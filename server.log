@@ -1,0 +1,16 @@
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3999
+   - Network:      http://192.168.100.189:3999
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1533113354171-490d836edde3?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1533113354171-490d836edde3?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1533113354171-490d836edde3?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1533113354171-490d836edde3?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1533113354171-490d836edde3?auto=format&fit=crop&w=1600&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1600&q=80 404
